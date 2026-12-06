@@ -10,7 +10,7 @@ import os
 
 ENTRY = (
     "Bitcoin closes 7 December at $48,017 on Binance BTC/USDT. "
-    "The Dec 6 V-bounce off the $40,833 capitulation low stalls at the 38.2% "
+    "The Dec 6 V-bounce off the $40,833 low stalls at the 38.2% "
     "Fibonacci retracement of the $59,640\u2013$40,833 plunge, with sellers "
     "defending $48,000 into the close."
 )

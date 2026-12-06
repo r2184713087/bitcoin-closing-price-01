@@ -11,9 +11,9 @@ make.fun bounty
 `/output/entry.txt`. The bounty asks for the Binance BTC/USDT daily close on
 7 December 2026.
 
-## The entry (229 characters, gate is 1–240)
+## The entry (216 characters, gate is 1–240)
 
-> Bitcoin closes 7 December at $48,017 on Binance BTC/USDT. The Dec 6 V-bounce off the $40,833 capitulation low stalls at the 38.2% Fibonacci retracement of the $59,640–$40,833 plunge, with sellers defending $48,000 into the close.
+> Bitcoin closes 7 December at $48,017 on Binance BTC/USDT. The Dec 6 V-bounce off the $40,833 low stalls at the 38.2% Fibonacci retracement of the $59,640–$40,833 plunge, with sellers defending $48,000 into the close.
 
 ## How the number was chosen
 
@@ -53,5 +53,5 @@ any other entry.
 ## Local test
 
 `python3 main.py` run twice: both runs byte-identical
-(sha256 `6aca1cc25120cf80eeaedd094662be4b433b55d4e2c59cc7084101b70cb23789`),
-229 characters, within the 1–240 gate.
+(sha256 `75e08a4d8e281fb8abac2f0df63696c79a3b050b68f70d1b03eb238a4305cc23`),
+216 characters, within the 1–240 gate.
